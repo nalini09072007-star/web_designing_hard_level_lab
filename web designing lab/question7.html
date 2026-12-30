@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MyMail Registration</title>
+</head>
+<body>
+
+    <h1 align="center">MyMail Registration Form</h1>
+
+    <form action="#" method="get">
+
+        <table border="1" cellpadding="10" align="center">
+
+            <tr>
+                <th colspan="2">Create Your Account</th>
+            </tr>
+
+            <tr>
+                <td>Full Name</td>
+                <td>
+                    <input type="text" name="fullname"
+                           autofocus required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Username</td>
+                <td>
+                    <input type="text" name="username"
+                           pattern="[a-z][a-z0-9]{4,14}"
+                           title="Username must be 5 to 15 characters, start with a lowercase letter and contain only lowercase letters and digits"
+                           required>
+                    @mymail.example
+                </td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td>
+                    <input type="password" name="password"
+                           pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                           title="Password must contain at least 8 characters, one capital letter and one digit"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Confirm Password</td>
+                <td>
+                    <input type="password" name="confirm"
+                           minlength="8" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>City</td>
+                <td>
+                    <input type="text" name="city"
+                           list="cities" required>
+
+                    <datalist id="cities">
+                        <option value="Chennai">
+                        <option value="Puducherry">
+                        <option value="Madurai">
+                        <option value="Coimbatore">
+                    </datalist>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Phone Number</td>
+                <td>
+                    <input type="tel" name="phone"
+                           pattern="[0-9]{10}"
+                           title="Enter exactly 10 digits">
+                </td>
+            </tr>
+
+            <tr>
+                <td>About You</td>
+                <td>
+                    <textarea name="about" maxlength="100"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="agree" required>
+                    I agree to the Terms and Conditions.
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>
